@@ -1,0 +1,52 @@
+.img-fluid{
+    height: 85px;
+    width:85px;
+}
+.arrow {
+  border: solid  rgb(58, 58, 58);
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 2px;
+ 
+  
+}
+.down {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+
+.dropdown:hover .dropdown-menu{
+  display:block;
+  
+}
+.dropdown.dropdown-menu{
+  display:none;
+}
+
+
+.card-img-top-1:hover {
+  transform: rotate(10deg);
+  
+  filter:brightness(1.5);
+}
+hr{
+  color:rgb(218 7 92);
+}
+
+.add-to-cart-btn:hover{
+  opacity: 0.5;
+}
+.shop-now:hover{
+  opacity: 0.5;
+}
+.view-all:hover{
+  
+  border:solid 2px;
+  border-color:rgb(218 7 92);
+  border-radius: 10%;
+  
+}
+.credential:hover{
+  opacity:0.5;
+}
+
